@@ -1,0 +1,11 @@
+Image URL,Supplier,Brand,Item Code,Description,Balance,Cost of Goods,Selling Price,Actual Inventory,Qty of Actual Inventory,Units,Amount per Item (COG)
+,Synergy Supply Co.,Aluminum Brand,ALU-001,Aluminum Foil Roll 25m,100,375.00,480.00,95,95,Box/Bundle,3.75
+,Synergy Supply Co.,Packaging Pro,PKG-001,Clear Plastic Wrap 500m,150,250.00,320.00,145,145,Roll,0.50
+,Quality Imports Ltd.,Steel Brand,STL-001,Steel Sheet Grade A,80,500.00,650.00,75,75,Sheet,5.00
+,Quality Imports Ltd.,Tin Brand,TIN-001,Tin Plate Roll,120,450.00,580.00,110,110,Roll,4.50
+,Metro Supplies,Copper Brand,COP-001,Copper Wire Spool,200,300.00,395.00,190,190,Spool,1.50
+,Metro Supplies,Brass Brand,BRS-001,Brass Fittings Box,90,200.00,260.00,85,85,Box,2.00
+,Global Trade Hub,Plastic Brand,PLS-001,Polyethylene Sheets Pack,250,150.00,200.00,240,240,Pack,0.75
+,Global Trade Hub,Rubber Brand,RUB-001,Rubber Seal Kit,110,180.00,235.00,100,100,Kit,1.80
+,Diamond Distributors,Glass Brand,GLS-001,Tempered Glass Sheet,60,350.00,450.00,55,55,Sheet,3.50
+,Diamond Distributors,Mirror Brand,MIR-001,Mirror Panel,75,400.00,520.00,70,70,Panel,4.00

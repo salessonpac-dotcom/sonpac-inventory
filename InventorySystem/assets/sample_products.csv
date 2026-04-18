@@ -1,0 +1,5 @@
+Name,SKU,Price,Quantity,Description
+Sample Product 1,SMP001,99.99,10,This is a sample product for testing import
+Sample Product 2,SMP002,149.50,5,Another sample product with different price
+Test Item,TST001,25.00,20,Basic test item for inventory
+Premium Product,PREM001,299.99,3,High-end premium product
